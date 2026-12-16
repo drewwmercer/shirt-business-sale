@@ -35,7 +35,7 @@
     },
     "devDependencies": {
         "browser-sync": "3.0.3",
-        "del": "^5.0.0",
+        "del": "^9.0.1",
         "gulp": "5.0.0",
         "merge-stream": "2.0.0"
     }
